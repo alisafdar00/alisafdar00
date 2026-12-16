@@ -10,7 +10,7 @@ I'm a software engineer with **16+ years of experience** building, maintaining, 
 - 🐛 Bug fixing and troubleshooting existing applications
 - 🗄️ MySQL database design and query optimization
 - 🔗 REST API development and third-party integrations
-- 🎨 Vue.js, JavaScript, jQuery, HTML, and CSS
+- 🎨 React js , Vue js, JavaScript, jQuery, HTML, and CSS
 - ⚙️ Git, GitHub, Docker, and application deployment
 
 ## 🛠️ Technologies & Tools
