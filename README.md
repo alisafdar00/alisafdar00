@@ -1,7 +1,7 @@
 # Hi, I'm Ali Safdar 👋
 
-### Senior Software Engineer | PHP | Laravel | CodeIgniter | Vue.js
-
+### Senior Software Engineer | PHP | Laravel | CodeIgniter | Vue Js | React Js | Next Js
+ 
 I'm a software engineer with **16+ years of experience** building, maintaining, and improving web applications. I specialize in PHP development, backend systems, database optimization, REST APIs, and troubleshooting production issues.
 
 ## 🚀 What I Do
